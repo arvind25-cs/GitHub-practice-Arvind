@@ -20,3 +20,6 @@ I hope to learn collaborative development workflows, version control best practi
 
 ## Fun Fact
 I enjoy solving coding challenges and continuously improving my technical skills.
+
+## Aiming to become 
+I want read more in social and i need to become an 
